@@ -1,0 +1,101 @@
+/* Creado por [victor garcia] - 30/09/2025 */
+
+/* --- Parte 1: Conexión y conceptos básicos --- */
+body {
+  background-color: #f9f6ff; /* un fondo muy claro lilac */
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Selector de ID */
+#encabezado-principal {
+  text-align: center;
+  color: #4b0082; /* morado intenso */
+  font-size: 40px;
+  margin-top: 70px; /* deja espacio por el menú fijo */
+}
+
+/* --- Parte 2: Box Model --- */
+.tarjeta-destino {
+  border: 1px solid #c9a0dc; /* borde morado claro */
+  padding: 16px;
+  margin: 20px auto;
+  width: 80%;
+  background: #fff;
+  position: relative; /* para la etiqueta absoluta */
+  box-shadow: 0 2px 5px rgba(75, 0, 130, 0.2);
+}
+
+/* --- Parte 3: Tipografía y selectores avanzados --- */
+.destacado {
+  font-weight: bold;
+  background-color: #d8b4fe; /* resaltado morado suave */
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+/* Enlaces de navegación */
+.menu-navegacion a {
+  text-decoration: none;
+  color: white;
+  margin: 0 15px;
+  font-weight: bold;
+}
+.menu-navegacion a:hover {
+  color: #e0b3ff; /* morado pastel */
+}
+
+/* --- Parte 4: Posicionamiento y Layout --- */
+.tarjeta-destino img {
+  float: left;
+  margin-right: 15px;
+}
+
+.etiqueta-nuevo {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: #800080; /* morado clásico */
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 0.9em;
+}
+
+/* Menú fijo */
+.menu-navegacion {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: #6a0dad; /* morado vibrante */
+  padding: 10px 0;
+  text-align: center;
+  z-index: 1000;
+}
+
+/* Footer */
+.pie-de-pagina {
+  text-align: center;
+  background-color: #6a0dad; /* mismo morado del menú */
+  color: white;
+  padding: 10px;
+  margin-top: 50px;
+}
+
+/* --- Parte 5: Diseño Responsive --- */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Media Query */
+@media (max-width: 600px) {
+  #encabezado-principal {
+    font-size: 28px;
+    color: #800080; /* se mantiene morado */
+  }
+  .tarjeta-destino {
+    width: 100%;
+  }
+}
